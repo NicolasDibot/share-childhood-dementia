@@ -1,0 +1,53 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+
+# R
+.Rhistory
+.RData
+.Rproj.user/
+renv/library/
+renv/staging/
+renv/python/
+renv/sandbox/
+
+# Local system and editor files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.idea/
+.vscode/
+
+# Data: keep only the public data instructions
+data/*
+!data/README.md
+*.csv
+*.tsv
+*.dta
+*.sav
+*.sas7bdat
+*.parquet
+*.feather
+*.rds
+*.rda
+*.zip
+*.7z
+*.tar
+*.gz
+
+# Generated article outputs
+outputs/
+*.log
+*.docx
+*.pdf
+*.png
+*.jpg
+*.jpeg
+*.tif
+*.tiff

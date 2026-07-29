@@ -1,0 +1,39 @@
+cff-version: 1.2.0
+message: "Please cite the associated manuscript and this software repository."
+title: "Analysis code for childhood modifiable risk factors and incident dementia in Europe"
+type: software
+version: 1.0.0
+date-released: 2026-07-29
+license: MIT
+repository-code: "https://github.com/NicolasDibot/share-childhood-dementia"
+url: "https://github.com/NicolasDibot/share-childhood-dementia"
+authors:
+  - family-names: "Dibot"
+    given-names: "Nicolas M."
+  - family-names: "Gharbi-Meliani"
+    given-names: "Amel"
+  - family-names: "Bayen"
+    given-names: "Eleonore"
+  - family-names: "Yaffe"
+    given-names: "Kristine"
+  - family-names: "Remy"
+    given-names: "Philippe"
+  - family-names: "Cleret de Langavant"
+    given-names: "Laurent"
+preferred-citation:
+  type: unpublished
+  title: "Childhood modifiable risk factors associated with incident dementia in Europe"
+  year: 2026
+  authors:
+    - family-names: "Dibot"
+      given-names: "Nicolas M."
+    - family-names: "Gharbi-Meliani"
+      given-names: "Amel"
+    - family-names: "Bayen"
+      given-names: "Eleonore"
+    - family-names: "Yaffe"
+      given-names: "Kristine"
+    - family-names: "Remy"
+      given-names: "Philippe"
+    - family-names: "Cleret de Langavant"
+      given-names: "Laurent"
